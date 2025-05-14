@@ -1,7 +1,7 @@
 For OCR (optical character recognition), this pipeline relies on the [AWS Textract](https://aws.amazon.com/en/textract/) cloud service.
 
 The reasons for choosing AWS are as follows:
-- The applications and our data from swissgeol.ch is hosted on AWS already. We already have data protection and security concepts in place for processing geological documents on AWS.
+- The swissgeol.ch applications and PDF files are hosted on AWS already. We already have data protection and security concepts in place for processing geological documents on AWS.
 - On our documents, AWS Textract produced OCR results of significantly higher quality compared to open source alternatives such as [Tesseract](https://github.com/tesseract-ocr/tesseract)/[OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF).
 - Reasonable throughput and low [pricing](https://aws.amazon.com/en/textract/pricing/) (0.0015 USD per page currently)
 
