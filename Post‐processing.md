@@ -1,4 +1,4 @@
-After applying [pre-processing](Pre-processing) and [OCR](OCR), the post-processing step produces a new PDF file where all the detected text is digitally legible.
+After applying [pre-processing](Pre‐processing) and [OCR](OCR), the post-processing step produces a new PDF file where all the detected text is digitally legible.
 
 ## Putting OCR text in the PDF file
 When AWS Textract applies OCR to a scanned document in a PDF file, the result is not a new PDF file, but rather just a list of all words that were detected on any page, together with the exact page number and bounding box for each word.
