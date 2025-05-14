@@ -23,6 +23,8 @@ There is not always a single objectively _correct_ reading order for a given doc
 >
 > In this table, with details about ventilation shafts in the Gotthard road tunnel, one reader might be interested in selecting/copying only the names of the different shafts without any other data, while another reader might be interested in selecting/copying all the data related to one particular shaft. There is no reading order that works equally well for both cases, as in the first case, the next word that should be selected after "Bäzberg" would be "Hospental", while in the second case, it should be "5,95 m".
 
+Most PDF viewers follow the order in which words are _defined_ in the source of the PDF file. In order words: when opening the PDF file with such a PDF viewer, the text selection behavior is directly influenced/controlled by the order in which text from OCR is inserted in to the PDF file. However, there are some PDF viewer applications that determine their own reading order. For such applications, the text selection behavior cannot be controlled by any reading order detection during OCR post-processing.
+
 ### Implementation
 
 This repository implements a reading order detection that works well for most of our documents. The implementation is based on a number of heuristic rules. Intuitively speaking, the reading order tries to detect and follow columns where relevant, whilst enforcing the constraint that text that is clearly above or clearly to the left of other text, should always be read first. A number of unit tests automatically verify that the reading order implementation behaves as expected.
