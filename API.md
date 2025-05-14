@@ -1,3 +1,15 @@
+## Installation
+
+Python 3.12 is required.
+
+Example using a virtual environment and `pip install`:
+
+```
+python -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt 
+```
+
 ## Usage
 The API is built on [FastAPI](https://fastapi.tiangolo.com/) and can be run by its CLI:
 ```bash
