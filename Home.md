@@ -5,4 +5,4 @@ PDF documents are processed in three steps:
 2. [OCR](OCR) (optical character recognition), using the AWS Textract cloud service.
 3. [Post‐processing](Post‐processing)
 
-The OCR pipeline can be [ran as a local script](Run as a script) or [deployed as an API](AP[I).
+The OCR pipeline can be [ran as a local script](Run-as-a-script) or [deployed as an API](API).
