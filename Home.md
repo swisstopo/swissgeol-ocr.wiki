@@ -5,8 +5,9 @@ PDF documents are processed in three steps:
 2. [OCR](OCR) (optical character recognition), using the AWS Textract cloud service.
 3. [Post‐processing](Post‐processing)
 
-The OCR pipeline can be [ran as a local script](Run-as-a-script) or [deployed as an API](API).
-
-When running the pipeline locally, files can be processed from a local directory or from an S3 bucket. Likewise, the output can be written to either a local directory or an S3 bucket.
-
-When running the pipeline through an API, only reading from and writing to S3 is supported.
+The OCR pipeline can be:
+- [ran as a local script](Run-as-a-script)
+  - PDF files can be processed from a local directory or from an S3 bucket
+  - likewise, the output PDF files can be written to either a local directory or an S3 bucket
+- [deployed as an API](API)
+  - in this case only reading from and writing to S3 is supported
