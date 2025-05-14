@@ -17,3 +17,14 @@ This repository implements a reading order detection that works well for most of
 ### Limitations
 The current reading order logic only considers the position (bounding box) of each word on the page. The accuracy could potentially be improved by considering additional features, such as visual page layout elements (table borders, background colors, etc.) or text semantics (i.e. the actual meaning of the words, and whether the order in which we read them produces a sensible text).
 
+For example, the dividing line in the following example completely changes not just the most plausible reading order, but also the meaning of the text, though both images have exactly the same words in the same position:
+
+<img src="https://github.com/user-attachments/assets/6d0a089c-059b-4b49-af9e-f8dce9eedc6f" align="center">
+<img src="https://github.com/user-attachments/assets/9afd7cf2-3b42-4d1c-85e2-1ca9d1925015" align="center">
+
+Similarly, the most plausible reading order for the following examples can only be derived from the actual meaning of the words, not from their position nor from other elements of the document layout:
+
+<img src="https://github.com/user-attachments/assets/fde4619d-bfca-4d1c-9f68-c03e85e1149f" align="center">
+<img src="https://github.com/user-attachments/assets/2d650dbf-dd01-4dc8-821f-d83025ffc2c2" align="center">
+
+Because reading order logic in this repository currently only considers the position of each word, it does not _see_ the difference between these examples and cannot change the detected reading order accordingly. However, in our experience on our data, there are very few examples where this actually matters. Almost always, a sensible reading order can be detected based on the word positions alone.
