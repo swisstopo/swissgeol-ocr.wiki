@@ -21,7 +21,7 @@ There is not always a single objectively _correct_ reading order for a given doc
 
 > ![image](https://github.com/user-attachments/assets/79e3b7d2-9256-4b20-b250-0bb460fe5a68)
 >
-> In this table, with details about ventilation shafts in the Gotthard road tunnel, one reader might be interested in selecting/copying only the names of the different shafts without any other data, while another reader might be interested in selecting/copying all the data related to one particular shaft. There is no reading order that works equally well for both cases.
+> In this table, with details about ventilation shafts in the Gotthard road tunnel, one reader might be interested in selecting/copying only the names of the different shafts without any other data, while another reader might be interested in selecting/copying all the data related to one particular shaft. There is no reading order that works equally well for both cases, as in the first case, the next word that should be selected after "Bäzberg" would be "Hospental", while in the second case, it should be "5,95 m".
 
 ### Implementation
 
