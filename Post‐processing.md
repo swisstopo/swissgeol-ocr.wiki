@@ -23,12 +23,12 @@ The current reading order logic only considers the position (bounding box) of ea
 
 For example, the dividing line in the following example completely changes not just the most plausible reading order, but also the meaning of the text, though both images have exactly the same words in the same position:
 
-<img src="https://github.com/user-attachments/assets/6d0a089c-059b-4b49-af9e-f8dce9eedc6f" align="center" hspace="20">
-<img src="https://github.com/user-attachments/assets/9afd7cf2-3b42-4d1c-85e2-1ca9d1925015" align="center" hspace="20">
+> <img src="https://github.com/user-attachments/assets/6d0a089c-059b-4b49-af9e-f8dce9eedc6f" align="center" hspace="20">
+> <img src="https://github.com/user-attachments/assets/9afd7cf2-3b42-4d1c-85e2-1ca9d1925015" align="center" hspace="20">
 
 Similarly, the most plausible reading order for the following examples can only be derived from the actual meaning of the words, not from their position nor from other elements of the document layout:
 
-<img src="https://github.com/user-attachments/assets/fde4619d-bfca-4d1c-9f68-c03e85e1149f" align="center" hspace="20">
-<img src="https://github.com/user-attachments/assets/2d650dbf-dd01-4dc8-821f-d83025ffc2c2" align="center" hspace="20">
+> <img src="https://github.com/user-attachments/assets/fde4619d-bfca-4d1c-9f68-c03e85e1149f" align="center" hspace="20">
+> <img src="https://github.com/user-attachments/assets/2d650dbf-dd01-4dc8-821f-d83025ffc2c2" align="center" hspace="20">
 
 Because the reading order logic in this repository currently only considers the position of each word, it does not _see_ the difference between these examples and cannot change the detected reading order accordingly. However, in our experience on our data, there are very few examples where this actually matters. Almost always, a sensible reading order can be detected based on the word positions alone, using the current implementation.
